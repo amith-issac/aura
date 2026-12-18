@@ -1,0 +1,9 @@
+# Restormer models (denoise, deblur, derain). Without it, OpenCV filters are used.
+deepinv
+# NIQE and BRISQUE quality scores.
+pyiqa>=0.1
+# Alternative Gradio interface; it uses the 4.x chat format.
+gradio>=4.0,<5
+# Tests.
+pytest
+httpx

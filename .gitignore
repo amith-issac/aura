@@ -1,0 +1,20 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+.pytest_cache/
+.ruff_cache/
+
+# Model weights and generated images
+*.pth
+*.pt
+*.safetensors
+*.ckpt
+diag_out/
+
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
