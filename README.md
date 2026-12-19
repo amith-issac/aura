@@ -74,3 +74,7 @@ Run the tests with `python -m pytest`. They work offline and need no model weigh
 - Models: [Swin2SR](https://huggingface.co/caidas) and Restormer, through [DeepInverse](https://github.com/deepinv/deepinv).
 
 Bundled frontend libraries are listed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+## Acknowledgements
+
+Thanks to Aswik Bal K M for discussing ideas on the same papers during the internship. We each built our own separate implementation.
